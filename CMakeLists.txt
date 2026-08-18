@@ -6,7 +6,7 @@ set(DICTIONARY_DECLARATIONS "#include <hive/chain/raw_compression_dictionaries.h
 set(MAP_INITIALIZATION "namespace hive { namespace chain {\n\
 const std::map<uint8_t, raw_dictionary_info> raw_dictionaries = {")
 
-FOREACH(DICTIONARY_NUM RANGE 104)
+FOREACH(DICTIONARY_NUM RANGE 108)
   STRING(LENGTH "${DICTIONARY_NUM}" DICTIONARY_NUM_LEN)
   IF(DICTIONARY_NUM_LEN EQUAL 1)
     SET(DICTIONARY_NUM_STRING "00${DICTIONARY_NUM}")
